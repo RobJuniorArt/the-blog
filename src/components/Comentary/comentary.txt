@@ -1,0 +1,1 @@
+220 - verificando os logs e usando o pm2 para subir a aplicão no server
