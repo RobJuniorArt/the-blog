@@ -1,3 +1,4 @@
 220 - verificando os logs e usando o pm2 para subir a aplicão no server
 221 - ajustes finais, remotePatterns de imagens, script para deploy e timezone.
 222 - Antes e depois do NestJS 11 - entenda a insfraestrutura. 01/01/27
+223 - NestJsum framework nodejs com typescipt feito para bak-ends robustos
