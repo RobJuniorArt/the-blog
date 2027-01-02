@@ -2,3 +2,4 @@
 221 - ajustes finais, remotePatterns de imagens, script para deploy e timezone.
 222 - Antes e depois do NestJS 11 - entenda a insfraestrutura. 01/01/27
 223 - NestJsum framework nodejs com typescipt feito para bak-ends robustos
+224 - Aula sobre o que é cada coisa dentro do NestJS
